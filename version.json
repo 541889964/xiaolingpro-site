@@ -1,0 +1,8 @@
+{
+  "version": "11.2",
+  "code": 35,
+  "apk": "https://541889964.github.io/xiaolingpro-site/download/XiaoLingPro-11.2.apk",
+  "size": 100194466,
+  "date": "2026-12-13",
+  "notes": "· 新增 App 内检查更新：发现新版直接下载并拉起安装器，不用再进 GitHub\n· 设置里新增「悬浮歌词上下位置」「左右位置」，拖动后也会记住\n· 歌词卡长句折行与逐字渐变换色修正\n· 灵动岛只做播控，音量键可调可唤醒"
+}

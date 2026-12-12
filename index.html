@@ -390,6 +390,52 @@ section.blk{padding:78px 0}
 .dl .fine span{white-space:nowrap}
 @media(max-width:880px){.dl{padding:36px 22px}}
 
+
+/* ============================================================
+   12. 手势 / 权限 / 作者
+   ============================================================ */
+.gestures{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:38px}
+.gest{border:1px solid var(--line); border-radius:18px; padding:20px; background:rgba(255,255,255,.018);
+  transition:.28s}
+.gest:hover{background:rgba(255,255,255,.038); border-color:rgba(255,255,255,.16)}
+.gest .g-ic{width:26px; height:26px; color:var(--warm); margin-bottom:12px}
+.gest b{display:block; font-size:13px; font-weight:400; letter-spacing:.02em}
+.gest p{font-size:12px; color:var(--dim); margin-top:6px; line-height:1.85}
+.perm{border:1px solid var(--line); border-radius:18px; overflow:hidden; margin-top:34px; background:rgba(255,255,255,.018)}
+.perm-row{display:grid; grid-template-columns:190px 1fr 150px; gap:16px; padding:15px 20px;
+  border-top:1px solid rgba(255,255,255,.06); font-size:12.5px; align-items:center}
+.perm-row:first-child{border-top:0; background:rgba(255,255,255,.025); font-size:10.5px;
+  letter-spacing:.14em; color:var(--dim-2)}
+.perm-row b{font-weight:400; color:var(--txt)}
+.perm-row span{color:var(--dim); line-height:1.8}
+.perm-row em{font-style:normal; font-size:11px; color:var(--warm); letter-spacing:.04em}
+.author{display:grid; grid-template-columns:150px 1fr; gap:34px; align-items:center;
+  border:1px solid var(--line); border-radius:24px; padding:32px; margin-top:36px;
+  background:radial-gradient(120% 130% at 0% 0%, rgba(255,143,94,.08), transparent 60%), rgba(255,255,255,.02)}
+.author img{width:150px; height:150px; border-radius:24px; object-fit:cover;
+  border:1px solid rgba(255,255,255,.16); filter:saturate(.92)}
+.author h3{font-size:20px}
+.author .role{font-size:11px; letter-spacing:.16em; color:var(--warm); margin-top:6px}
+.author p{font-size:13px; color:var(--dim); margin-top:14px; line-height:2}
+.author .tags{display:flex; flex-wrap:wrap; gap:7px; margin-top:16px}
+.author .tags span{font-size:11px; color:var(--dim); border:1px solid var(--line); border-radius:100px;
+  padding:4px 11px}
+.author .links{display:flex; gap:14px; margin-top:18px; font-size:12px}
+.author .links a{color:var(--warm); border-bottom:1px solid rgba(255,179,135,.35); padding-bottom:1px}
+.dlcard{display:flex; flex-wrap:wrap; gap:18px; align-items:center; justify-content:center;
+  margin-top:26px; font-size:11.5px; color:var(--dim-2)}
+.dlcard span{display:inline-flex; align-items:center; gap:6px}
+.dlcard span::before{content:""; width:3px; height:3px; border-radius:50%; background:var(--warm); opacity:.7}
+@media(max-width:880px){
+  .gestures{grid-template-columns:1fr 1fr}
+  .perm-row{grid-template-columns:1fr; gap:4px; padding:14px 16px}
+  .perm-row:first-child{display:none}
+  .author{grid-template-columns:1fr; gap:20px; padding:24px; text-align:center}
+  .author img{margin:0 auto; width:110px; height:110px}
+  .author .tags,.author .links{justify-content:center}
+}
+@media(max-width:520px){.gestures{grid-template-columns:1fr}}
+
 /* ============================================================
    11. 页脚
    ============================================================ */
@@ -417,8 +463,10 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
     <div class="links">
       <a href="#features">功能</a>
       <a href="#screens">界面</a>
+      <a href="#gestures">手势</a>
       <a href="#install">安装</a>
       <a href="#faq">常见问题</a>
+      <a href="#author">作者</a>
       <a href="#changelog">更新日志</a>
     </div>
     <a class="nav-dl" href="#download">
@@ -434,9 +482,9 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
   <header class="hero">
     <div class="hero-in">
       <div>
-        <div class="badge"><i></i><span>v11.1 · 独立开发 · 无广告</span></div>
+        <div class="badge"><i></i><span>v11.2 · 独立开发 · 无广告</span></div>
         <h1>抖音视频去水印，<br>顺手做成<em>音乐播放器</em>。</h1>
-        <p class="sub">小灵 Pro 是一个安卓应用。把抖音分享链接丢进去，得到<b>无水印的原片</b>与图集原图；想听歌时它又是<b>酷我音乐播放器</b>，带逐字歌词、悬浮歌词和贴顶灵动岛。数据都在手机本地，不需要注册。</p>
+        <p class="sub">小灵 Pro 是一个安卓应用。把抖音分享链接丢进去，得到<b>无水印的原片</b>与图集原图；想听歌时它又是<b>酷我音乐播放器</b>，带逐字歌词、悬浮歌词和贴顶灵动岛。数据都在手机本地，不需要注册；新版本会在 App 里自己提示，不用回来看网页。</p>
         <div class="cta">
           <a class="btn btn-primary" href="#download">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5v10.5m0 0 4-4m-4 4-4-4M4.5 19h15" stroke="#1d130c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -487,7 +535,7 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
 <!-- ===== 规格条 ===== -->
 <div class="stats">
   <div class="stats-in">
-    <div class="stat"><b>11.1</b><span>当前版本</span></div>
+    <div class="stat"><b>11.2</b><span>当前版本</span></div>
     <div class="stat"><b>96 MB</b><span>安装包体积</span></div>
     <div class="stat"><b>2</b><span>核心工具</span></div>
     <div class="stat"><b>0</b><span>广告与推送</span></div>
@@ -644,6 +692,41 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
     </div>
   </section>
 
+  <!-- ===== 手势 ===== -->
+  <section class="blk" id="gestures">
+    <div class="head rv">
+      <span class="kicker">GESTURES</span>
+      <h2>没什么按钮的地方，都靠手势</h2>
+      <p>这个应用几乎没有设置项，常用操作都藏在手势和按键里，记住这几条就够用。</p>
+    </div>
+    <div class="gestures">
+      <div class="gest rv">
+        <svg class="g-ic" viewBox="0 0 24 24" fill="none"><path d="M12 3v18M5 8l7-5 7 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <b>拖动悬浮歌词</b><p>按住歌词卡片就能挪位置，松手会记住；上下位置也能在设置里用档位调。</p>
+      </div>
+      <div class="gest rv">
+        <svg class="g-ic" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="5" stroke="currentColor" stroke-width="1.4"/><path d="M9 12h6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        <b>长按换歌词样式</b><p>长按卡片约 0.6 秒，在胶囊双行、极简单行、卡片带来源之间循环。</p>
+      </div>
+      <div class="gest rv">
+        <svg class="g-ic" viewBox="0 0 24 24" fill="none"><path d="M7 20V7m0 0 4 4M7 7 3 11M17 4v13m0 0 4-4m-4 4-4-4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <b>双击换字号</b><p>双击卡片在三档字号之间切换，小屏和大屏都能找到合适的密度。</p>
+      </div>
+      <div class="gest rv">
+        <svg class="g-ic" viewBox="0 0 24 24" fill="none"><path d="M4 12h16M4 12l5-5M4 12l5 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <b>播放页左右滑</b><p>在播放页横向拖动调进度，滑得越远跳得越多，松手即生效。</p>
+      </div>
+      <div class="gest rv">
+        <svg class="g-ic" viewBox="0 0 24 24" fill="none"><path d="M4 13h4l3-3v8l-3-3H4z" fill="currentColor" opacity=".8"/><path d="M15 9.5a4 4 0 0 1 0 5M17.6 7a7.4 7.4 0 0 1 0 10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        <b>右侧上下滑调音量</b><p>在播放页右半边垂直滑动直接改媒体音量，左侧上下滑保留给别的操作。</p>
+      </div>
+      <div class="gest rv">
+        <svg class="g-ic" viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="18" height="12" rx="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 12h3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        <b>音量键唤醒灵动岛</b><p>岛隐藏或收起了，按一下音量键就会回来，并显示当前音量百分比。</p>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== 安装 ===== -->
   <section class="blk" id="install">
     <div class="head rv">
@@ -670,6 +753,15 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
       </div>
     </div>
     <div class="note-line rv"><span>如果提示「解析包时出现问题」，多半是下载不完整。删掉重下，或用电脑下载后传到手机。</span></div>
+
+    <div class="perm rv">
+      <div class="perm-row"><b>权限</b><span>用来做什么</span><em>不给会怎样</em></div>
+      <div class="perm-row"><b>显示在其他应用上层</b><span>把悬浮歌词和灵动岛画在桌面之上</span><em>两个浮窗都不出现</em></div>
+      <div class="perm-row"><b>通知</b><span>通知栏播控、下载进度、更新提醒</span><em>只能回 App 里操作</em></div>
+      <div class="perm-row"><b>照片与视频</b><span>选壁纸、把下载的视频存进相册</span><em>壁纸与保存不可用</em></div>
+      <div class="perm-row"><b>安装未知应用</b><span>App 内点「立即更新」后自动装新版本</span><em>需要手动去下载文件夹安装</em></div>
+      <div class="perm-row"><b>网络</b><span>解析抖音、搜索与播放音乐</span><em>全部核心功能失效</em></div>
+    </div>
   </section>
 
   <!-- ===== FAQ ===== -->
@@ -715,7 +807,8 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
       <h2>改到 11.1 的过程</h2>
     </div>
     <div class="tline">
-      <div class="tl-row hot rv"><div class="v">v11.1 · 当前</div><h4>悬浮歌词与灵动岛彻底分开</h4><p>歌词卡改用原生排版真折行，长句不再压出背景；逐字染色改成连贯渐变；灵动岛只做播控，贴顶固定不可拖动，音量键可调可唤醒；设置里新增「灵动岛」「岛内显示歌词」两个开关。</p></div>
+      <div class="tl-row hot rv"><div class="v">v11.2 · 当前</div><h4>App 内检查更新、悬浮歌词位置可调</h4><p>启动静默检查 + 设置里手动检查，发现新版直接下载并拉安装器，不用再进 GitHub；设置新增「上下位置」「左右位置」两档调节，拖动后的位置也会被记住。</p></div>
+      <div class="tl-row rv"><div class="v">v11.1</div><h4>悬浮歌词与灵动岛彻底分开</h4><p>歌词卡改用原生排版真折行，长句不再压出背景；逐字染色改成连贯渐变；灵动岛只做播控，贴顶固定不可拖动，音量键可调可唤醒；设置里新增「灵动岛」「岛内显示歌词」两个开关。</p></div>
       <div class="tl-row rv"><div class="v">v11.0</div><h4>后台划掉继续播</h4><p>前台服务 + 进度持久化，任务被清理后重新打开会接着放；锁定状态下可在岛内解锁。</p></div>
       <div class="tl-row rv"><div class="v">v10.9</div><h4>歌词样式与智能暂停</h4><p>四种字幕排版与逐字染色；语音输入、录音时自动暂停，结束后恢复。</p></div>
       <div class="tl-row rv"><div class="v">v10.8</div><h4>抖音解析引擎重写、下载中心</h4><p>四级解析链路，多清晰度与图集；通知栏播控加固，壁纸压暗，视频手势上线。</p></div>
@@ -725,21 +818,49 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
     </div>
   </section>
 
+  <!-- ===== 作者 ===== -->
+  <section class="blk" id="author" style="padding-bottom:34px">
+    <div class="head rv">
+      <span class="kicker">ABOUT THE AUTHOR</span>
+      <h2>谁写的</h2>
+      <p>一个人，业余时间，从零开始写到 11.2。</p>
+    </div>
+    <div class="author rv">
+      <img src="./assets/author.webp" alt="作者头像" loading="lazy">
+      <div>
+        <h3>小灵的作者</h3>
+        <div class="role">独立开发者 · 一个人写完</div>
+        <p>做这个应用的原因很朴素：想存一条抖音视频，被水印和倒卖软件烦到了，就自己动手。后来想听歌又被广告打断，干脆把播放器也做了进来。界面全部手写，图标用代码画，没有套任何 UI 模板——不是为了炫技，是模板一看就知道是模板。</p>
+        <p>项目还在改。你遇到的问题、想要的功能，都可以直接说，改得动就改。这里不放联系方式，需要找我就走 GitHub。</p>
+        <div class="tags">
+          <span>Android / Java</span><span>自绘 UI</span><span>播放器</span><span>网络解析</span>
+        </div>
+        <div class="links">
+          <a href="https://github.com/541889964" target="_blank" rel="noopener">GitHub</a>
+          <a href="#changelog">更新记录</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== 下载 ===== -->
-  <section class="blk" id="download" style="padding-top:20px">
+  <section class="blk" id="download" style="padding-top:26px">
     <div class="dl rv">
-      <h2>下载小灵 Pro 11.1</h2>
-      <p>APK · 96 MB · Android 8.1 及以上 · arm64 与 armeabi-v7a<br>免费、无广告、无需登录</p>
+      <h2>下载小灵 Pro 11.2</h2>
+      <p>点一下就开始下载，不用登录、不用进 GitHub、不用注册网盘。<br>装好之后新版本会在 App 里自己提示。</p>
       <div class="cta">
-        <a class="btn btn-primary" href="https://github.com/541889964/XiaoLingPro_App/releases/download/v8.4.69/app-release.apk">
+        <a class="btn btn-primary" href="https://541889964.github.io/xiaolingpro-site/download/XiaoLingPro-11.2.apk">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5v10.5m0 0 4-4m-4 4-4-4M4.5 19h15" stroke="#1d130c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span>直接下载 APK</span>
+          <span>下载 APK · 96 MB</span>
         </a>
-        <a class="btn btn-line" href="https://github.com/541889964/XiaoLingPro_App/releases" target="_blank" rel="noopener">
-          <span>查看全部版本</span>
+        <a class="btn btn-line" href="https://github.com/541889964/XiaoLingPro_App/releases/download/v8.4.69/app-release.apk">
+          <span>备用线路</span>
         </a>
       </div>
-      <div class="fine"><span>下载即表示你了解：解析与音乐资源均来自第三方公开接口，仅供个人学习使用。</span></div>
+      <div class="dlcard">
+        <span>版本 11.2</span><span>Android 8.1+</span><span>arm64 / armeabi-v7a</span><span>更新于 2026-12</span>
+      </div>
+      <div class="fine"><span>解析与音乐资源来自第三方公开接口，仅供个人学习使用。所有数据都存在本机。</span></div>
     </div>
   </section>
 
@@ -753,6 +874,7 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
         <a href="#features">功能</a>
         <a href="#install">安装</a>
         <a href="#faq">常见问题</a>
+        <a href="#author">作者</a>
         <a href="https://github.com/541889964/XiaoLingPro_App" target="_blank" rel="noopener">GitHub</a>
       </nav>
     </div>
