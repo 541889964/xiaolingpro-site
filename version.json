@@ -1,8 +1,9 @@
 {
-  "version": "11.5",
-  "code": 38,
-  "apk": "https://github.com/541889964/XiaoLingPro_App/releases/latest/download/app-release.apk",
-  "size": 100198562,
+  "version": "11.6.1",
+  "code": 40,
+  "apk": "https://541889964.github.io/xiaolingpro-site/download/XiaoLingPro.apk",
+  "fallback": "https://github.com/541889964/XiaoLingPro_App/releases/latest/download/app-release.apk",
+  "size": 100202658,
   "date": "2026-12-13",
-  "notes": "· 抖音解析重构：本机打开桌面作品页读取无水印直链，收集多条 CDN 备用线路\n· 桌面页拿不到时自动回退分享页解析与第三方接口兜底\n· 文案、作者、封面节点按当前页面重新对齐"
+  "notes": "· 抖音解析改为服务端多接口分两波竞速，先返回可用直链的胜出，本机页面取流兜底\n· 补齐作者、封面、配乐、时长等解析信息\n· 修复下载中心已完成任务打不开文件的问题，播放页空链接保护\n· 销毁时清理回调，减少后台占用"
 }
