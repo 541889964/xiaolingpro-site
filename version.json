@@ -1,8 +1,8 @@
 {
-  "version": "11.3",
-  "code": 36,
-  "apk": "https://541889964.github.io/xiaolingpro-site/download/XiaoLingPro-11.3.apk",
+  "version": "11.5",
+  "code": 38,
+  "apk": "https://github.com/541889964/XiaoLingPro_App/releases/latest/download/app-release.apk",
   "size": 100198562,
   "date": "2026-12-13",
-  "notes": "· 抖音解析改为本机用抖音页面取流，修好「解析失败 / Unable to resolve host api.vvhan.com」\n· 移除已停服的第三方解析兜底，解析更快更稳\n· 粘贴整段分享文案时自动只保留链接\n· 上一次的检查更新、悬浮歌词位置调节一并包含"
+  "notes": "· 抖音解析重构：本机打开桌面作品页读取无水印直链，收集多条 CDN 备用线路\n· 桌面页拿不到时自动回退分享页解析与第三方接口兜底\n· 文案、作者、封面节点按当前页面重新对齐"
 }
