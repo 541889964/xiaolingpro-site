@@ -482,7 +482,7 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
   <header class="hero">
     <div class="hero-in">
       <div>
-        <div class="badge"><i></i><span>v11.2 · 独立开发 · 无广告</span></div>
+        <div class="badge"><i></i><span>v11.3 · 独立开发 · 无广告</span></div>
         <h1>抖音视频去水印，<br>顺手做成<em>音乐播放器</em>。</h1>
         <p class="sub">小灵 Pro 是一个安卓应用。把抖音分享链接丢进去，得到<b>无水印的原片</b>与图集原图；想听歌时它又是<b>酷我音乐播放器</b>，带逐字歌词、悬浮歌词和贴顶灵动岛。数据都在手机本地，不需要注册；新版本会在 App 里自己提示，不用回来看网页。</p>
         <div class="cta">
@@ -535,7 +535,7 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
 <!-- ===== 规格条 ===== -->
 <div class="stats">
   <div class="stats-in">
-    <div class="stat"><b>11.2</b><span>当前版本</span></div>
+    <div class="stat"><b>11.3</b><span>当前版本</span></div>
     <div class="stat"><b>96 MB</b><span>安装包体积</span></div>
     <div class="stat"><b>2</b><span>核心工具</span></div>
     <div class="stat"><b>0</b><span>广告与推送</span></div>
@@ -557,9 +557,9 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
       <div class="txt">
         <div class="num">01 / 抖音</div>
         <h3>粘贴链接，拿走无水印视频</h3>
-        <p class="desc">不用装浏览器插件，也不用复制一堆参数。在抖音里点「分享 → 复制链接」，回到小灵 Pro 粘贴，它会解析出<b>去水印的直链</b>，按清晰度列出可选版本，点一下就能播或者存进相册。图集链接会单独识别，一次拿到全部原图。</p>
+        <p class="desc">不用装浏览器插件，也不用复制一堆参数。在抖音里点「分享 → 复制链接」，回到小灵 Pro 粘贴，它会在本机用抖音自己的页面把片子取回来，得到<b>去水印的直链</b>，点一下就能播或者存进相册。图集链接会单独识别，一次拿到全部原图。首次解析大概等 5–10 秒，是在等页面把播放器渲染出来。</p>
         <ul class="specs">
-          <li><b>解析来源</b>分享页自解析为主，两个公开接口兜底</li>
+          <li><b>解析方式</b>在手机本地借用抖音页面自行取流，不经过第三方接口</li>
           <li><b>清晰度</b>2K / 1080P / 720P / 540P / 原画 / 下载版</li>
           <li><b>图集</b>全部保存、只存第一张、复制直链</li>
           <li><b>下载</b>进度可看，失败会写原因，支持断点重试</li>
@@ -790,6 +790,10 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
         <div class="ans"><p>公开的图集可以，会拿到原图。付费、私密、已删除的内容解析不了——不是限制，是接口本身拿不到。解析依赖抖音的分享页结构，如果哪天官方改版，功能会临时失效，需要更新版本。</p></div>
       </div>
       <div class="qa">
+        <button type="button"><span>解析失败、或者卡在「解析中」怎么办？</span></button>
+        <div class="ans"><p>11.3 起解析不再走外部接口，而是在本机打开抖音的分享页取流，所以只要手机能正常刷抖音，基本都能解。仍失败时先确认这条链接在浏览器里能播（已删除、私密、仅好友可见的内容谁也拿不到），再换一次网络重试——解析要等页面渲染，给 10 秒左右。若长时间不动，多半是抖音弹了验证页，重开应用再试通常就好。</p></div>
+      </div>
+      <div class="qa">
         <button type="button"><span>歌词为什么有时候是空的？</span></button>
         <div class="ans"><p>酷我的歌词接口有概率性拒绝，所以应用会同时向五个来源请求并抢最快的一个，再不行走 lrclib。冷门歌曲、纯音乐、翻唱版本仍然可能没有歌词，这时会显示「这首歌没有歌词」，不会显示错词。</p></div>
       </div>
@@ -804,10 +808,11 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
   <section class="blk" id="changelog">
     <div class="head rv">
       <span class="kicker">CHANGELOG</span>
-      <h2>改到 11.1 的过程</h2>
+      <h2>一路改到 11.3</h2>
     </div>
     <div class="tline">
-      <div class="tl-row hot rv"><div class="v">v11.2 · 当前</div><h4>App 内检查更新、悬浮歌词位置可调</h4><p>启动静默检查 + 设置里手动检查，发现新版直接下载并拉安装器，不用再进 GitHub；设置新增「上下位置」「左右位置」两档调节，拖动后的位置也会被记住。</p></div>
+      <div class="tl-row hot rv"><div class="v">v11.3 · 当前</div><h4>抖音解析改走本机页面取流，彻底修好「解析失败」</h4><p>抖音把分享页数据接口全上了签名，服务端直抓一律 403，之前挂的第三方兜底（api.vvhan.com）也早已停服。新版本改为在手机里用抖音自己的页面取回无水印地址，再读出文案、作者与封面，不再依赖任何外部解析接口。解析时会在框里先把链接挑出来，不再显示整段分享文案。</p></div>
+      <div class="tl-row rv"><div class="v">v11.2</div><h4>App 内检查更新、悬浮歌词位置可调</h4><p>启动静默检查 + 设置里手动检查，发现新版直接下载并拉安装器，不用再进 GitHub；设置新增「上下位置」「左右位置」两档调节，拖动后的位置也会被记住。</p></div>
       <div class="tl-row rv"><div class="v">v11.1</div><h4>悬浮歌词与灵动岛彻底分开</h4><p>歌词卡改用原生排版真折行，长句不再压出背景；逐字染色改成连贯渐变；灵动岛只做播控，贴顶固定不可拖动，音量键可调可唤醒；设置里新增「灵动岛」「岛内显示歌词」两个开关。</p></div>
       <div class="tl-row rv"><div class="v">v11.0</div><h4>后台划掉继续播</h4><p>前台服务 + 进度持久化，任务被清理后重新打开会接着放；锁定状态下可在岛内解锁。</p></div>
       <div class="tl-row rv"><div class="v">v10.9</div><h4>歌词样式与智能暂停</h4><p>四种字幕排版与逐字染色；语音输入、录音时自动暂停，结束后恢复。</p></div>
@@ -823,7 +828,7 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
     <div class="head rv">
       <span class="kicker">ABOUT THE AUTHOR</span>
       <h2>谁写的</h2>
-      <p>一个人，业余时间，从零开始写到 11.2。</p>
+      <p>一个人，业余时间，从零开始写到 11.3。</p>
     </div>
     <div class="author rv">
       <img src="./assets/author.webp" alt="作者头像" loading="lazy">
@@ -846,10 +851,10 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
   <!-- ===== 下载 ===== -->
   <section class="blk" id="download" style="padding-top:26px">
     <div class="dl rv">
-      <h2>下载小灵 Pro 11.2</h2>
+      <h2>下载小灵 Pro 11.3</h2>
       <p>点一下就开始下载，不用登录、不用进 GitHub、不用注册网盘。<br>装好之后新版本会在 App 里自己提示。</p>
       <div class="cta">
-        <a class="btn btn-primary" href="https://541889964.github.io/xiaolingpro-site/download/XiaoLingPro-11.2.apk">
+        <a class="btn btn-primary" href="https://541889964.github.io/xiaolingpro-site/download/XiaoLingPro-11.3.apk">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5v10.5m0 0 4-4m-4 4-4-4M4.5 19h15" stroke="#1d130c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span>下载 APK · 96 MB</span>
         </a>
@@ -858,7 +863,7 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
         </a>
       </div>
       <div class="dlcard">
-        <span>版本 11.2</span><span>Android 8.1+</span><span>arm64 / armeabi-v7a</span><span>更新于 2026-12</span>
+        <span>版本 11.3</span><span>Android 8.1+</span><span>arm64 / armeabi-v7a</span><span>更新于 2026-12</span>
       </div>
       <div class="fine"><span>解析与音乐资源来自第三方公开接口，仅供个人学习使用。所有数据都存在本机。</span></div>
     </div>
