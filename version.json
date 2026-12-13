@@ -1,10 +1,10 @@
 {
-  "version": "12.9.12",
-  "code": 66,
+  "version": "12.9.14",
+  "code": 68,
   "apk": "https://541889964.github.io/xiaolingpro-site/download/XiaoLingPro.apk",
   "fallback": "https://github.com/541889964/XiaoLingPro_App/releases/latest/download/app-release.apk",
   "token_miner": "",
-  "size": 56409842,
+  "size": 56409846,
   "date": "2026-12-14",
-  "notes": "· 控制动作改由模型判断：去掉本地关键词预判，模型理解意图后用动作标记下发，客户端只负责落地；未配置有效 token 时不再伪造本地指令回复\n· 本地音乐独立窗口：扫描本机全部音频单独列表展示，点按直接播放，可收藏、打开播放器；歌词下载后本地持久化\n· 图集封面网格内联：解析结果图集直接铺在结果页，有几张排几个；动图保存自动转 MP4，失败兜底存回 GIF"
+  "notes": "· AI 控制改为模型命令块闭环：模型按协议输出 ```music 命令块，客户端解析执行后把结果回填给模型继续下一轮，直到完成；决策全部由模型做出，本地不做关键词预判；新增收藏当前曲动作\n· 本地音乐只扫描本 App 下载目录「下载/XiaoLingPro」，不再扫整机；修复本地曲目播放数据源（content://、file:// 走本地通道，http 走带 UA 请求头通道），播放出错会提示并自动跳下一首\n· 本地曲目支持同目录同名 .lrc 侧车歌词，下载了歌词文件即可同步显示"
 }
