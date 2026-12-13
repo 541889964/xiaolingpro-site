@@ -1,9 +1,9 @@
 {
-  "version": "12.5",
-  "code": 50,
+  "version": "12.6",
+  "code": 51,
   "apk": "https://541889964.github.io/xiaolingpro-site/download/XiaoLingPro.apk",
   "fallback": "https://github.com/541889964/XiaoLingPro_App/releases/latest/download/app-release.apk",
-  "size": 56355317,
+  "size": 56355866,
   "date": "2026-12-13",
-  "notes": "· 修复 App 内壁纸被放大裁切、头顶和腿脚被切掉的问题\n· 视频壁纸改取首帧按封面裁切铺满，取景与系统锁屏一致，不再二次缩放\n· 静态/视频背景统一居中裁切，不拉伸变形、不留边\n· 系统静态壁纸可直接取视频首帧写入桌面；动态壁纸仍由系统动态壁纸服务提供"
+  "notes": "· 恢复 App 内动态壁纸循环播放，不再是静态首帧\n· 播放器改用官方 PlayerView（texture_view + zoom 封面裁切），缩放裁切由内部完成\n· 取景与系统锁屏一致，不手写变换矩阵、不二次缩放、不放大裁切\n· 静态/视频背景统一居中铺满，不拉伸变形、不留边"
 }
