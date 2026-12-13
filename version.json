@@ -1,9 +1,9 @@
 {
-  "version": "12.6",
-  "code": 51,
+  "version": "12.7",
+  "code": 52,
   "apk": "https://541889964.github.io/xiaolingpro-site/download/XiaoLingPro.apk",
   "fallback": "https://github.com/541889964/XiaoLingPro_App/releases/latest/download/app-release.apk",
-  "size": 56355866,
+  "size": 56373906,
   "date": "2026-12-13",
-  "notes": "· 恢复 App 内动态壁纸循环播放，不再是静态首帧\n· 播放器改用官方 PlayerView（texture_view + zoom 封面裁切），缩放裁切由内部完成\n· 取景与系统锁屏一致，不手写变换矩阵、不二次缩放、不放大裁切\n· 静态/视频背景统一居中铺满，不拉伸变形、不留边"
+  "notes": "· 底部新增「助手」入口，接入智谱网页助手签名链路，流式逐字回复\n· 多会话切换/新建/删除，可自定义名字、角色与偏好，联网开关一键切换\n· token 官网托管、定时拉取，401 或过期自动重拉；root 设备可从智谱私有目录本地提取 token，并自动检测智谱是否安装\n· 解析页整套重做：批量粘贴逐条解析、封面缩略图、保存封面/提取音频、收藏夹、历史过滤、成功率与耗时统计"
 }
