@@ -42,7 +42,8 @@
     "assistant_id": "65940acff94777010aa6b796",
     "api": "https://chatglm.cn/chatglm/backend-api/assistant/stream",
     "delete_api": "",
-    "expire": 0
+    "expire": 0,
+    "tokens": []
   },
   "music": {
     "search": "https://search.kuwo.cn/r.s",

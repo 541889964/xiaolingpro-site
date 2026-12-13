@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
 官网 token 健康巡检：
-- 读取 config.json 的 ai.token（明文共享 token）；
-- 带签名向官方流式接口发一次探针，401/403 判定为已失效；
-- 失效则从配置里移除 token / token_enc / token_name / token_time，避免主 App 拿到废 token。
+- 遍历 config.json 的 ai.tokens[] 共享 token 列表；
+- 明文 token 带签名向官方流式接口发探针，401/403 判定已失效，直接从列表移除；
+- 加密 token（token_enc）没有密码无法离线校验，跳过，不做删除；
+- 兼容旧版 ai.token 单条：失效则移除 token / token_enc / token_name / token_time。
 
-加密 token（token_enc）没有密码无法离线校验，本脚本跳过，不做删除。
 定时由 .github/workflows/token-health.yml 触发，也可手动 workflow_dispatch。
 """
 import base64
@@ -20,6 +20,7 @@ CONFIG = "config.json"
 DEF_API = "https://chatglm.cn/chatglm/backend-api/assistant/stream"
 DEF_SECRET = "8a1317a7468aa3ad86e997d08f3f31cb"
 DEF_ASSISTANT = "65940acff94777010aa6b796"
+INVALID_CODES = (401, 403)
 
 
 def device_id(token: str) -> str:
@@ -39,6 +40,11 @@ def perturbed(ts: str) -> str:
     return "".join(s)
 
 
+def time_ms() -> int:
+    import time
+    return int(time.time() * 1000)
+
+
 def probe(token: str, secret: str, assistant: str, api: str) -> int:
     body = json.dumps({
         "assistant_id": assistant,
@@ -49,7 +55,7 @@ def probe(token: str, secret: str, assistant: str, api: str) -> int:
         "meta_data": {"selected_model": "glm-5.4", "reasoning_effort": "max", "platform": "pc"},
     }).encode("utf-8")
 
-    ts = perturbed(str(int(time_ms())))
+    ts = perturbed(str(time_ms()))
     nonce = str(uuid.uuid4())
     sign = hashlib.md5(f"{ts}-{nonce}-{secret}".encode()).hexdigest()
     req = Request(api, data=body, method="POST")
@@ -74,37 +80,59 @@ def probe(token: str, secret: str, assistant: str, api: str) -> int:
         return 0
 
 
-def time_ms() -> int:
-    import time
-    return int(time.time() * 1000)
-
-
 def main():
     if not os.path.exists(CONFIG):
         print("config.json not found")
         return
     cfg = json.load(open(CONFIG, encoding="utf-8"))
     ai = cfg.get("ai", {})
-    token = ai.get("token", "")
-    if not token:
-        print("no plain token, skip health check")
-        return
 
     secret = ai.get("secret", "") or DEF_SECRET
     assistant = ai.get("assistant_id", "") or DEF_ASSISTANT
     api = ai.get("api", "") or DEF_API
-    code = probe(token, secret, assistant, api)
-    print("probe status:", code)
 
-    if code in (401, 403):
-        for k in ("token", "token_enc", "token_name", "token_time"):
-            ai.pop(k, None)
-        cfg["ai"] = ai
+    changed = False
+
+    # 1) 遍历 ai.tokens[]
+    tokens = ai.get("tokens")
+    if isinstance(tokens, list):
+        kept = []
+        for entry in tokens:
+            if not isinstance(entry, dict):
+                continue
+            plain = entry.get("token", "")
+            enc = entry.get("token_enc", "")
+            name = entry.get("name", "")
+            if plain:
+                code = probe(plain, secret, assistant, api)
+                print(f"[tokens] {name or '未命名'} probe status: {code}")
+                if code in INVALID_CODES:
+                    print(f"[tokens] 移除失效条目：{name or '未命名'}")
+                    changed = True
+                    continue
+            else:
+                print(f"[tokens] {name or '未命名'} 为加密条目，跳过校验")
+            kept.append(entry)
+        ai["tokens"] = kept
+
+    # 2) 兼容旧版 ai.token 单条
+    legacy = ai.get("token", "")
+    if legacy:
+        code = probe(legacy, secret, assistant, api)
+        print("[legacy] probe status:", code)
+        if code in INVALID_CODES:
+            for k in ("token", "token_enc", "token_name", "token_time"):
+                ai.pop(k, None)
+            changed = True
+            print("[legacy] 失效 token 已移除")
+
+    cfg["ai"] = ai
+    if changed:
         with open(CONFIG, "w", encoding="utf-8") as f:
             json.dump(cfg, f, ensure_ascii=False, indent=2)
-        print("invalid token removed from config")
+        print("config updated: invalid tokens removed")
     else:
-        print("token still valid, keep config")
+        print("all checked tokens still valid, keep config")
 
 
 if __name__ == "__main__":

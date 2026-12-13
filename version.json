@@ -1,10 +1,10 @@
 {
-  "version": "12.8",
-  "code": 53,
+  "version": "12.9",
+  "code": 54,
   "apk": "https://541889964.github.io/xiaolingpro-site/download/XiaoLingPro.apk",
   "fallback": "https://github.com/541889964/XiaoLingPro_App/releases/latest/download/app-release.apk",
   "token_miner": "https://github.com/541889964/XiaoLingToken_App/releases/latest/download/app-release.apk",
-  "size": 56390566,
+  "size": 56391166,
   "date": "2026-12-13",
-  "notes": "· AI 权限中心：联网/上下文/播放控制/下载/外链/朗读/悬浮窗逐项开关\n· 五个概念功能：跨模块上下文、全息悬浮球、语音意念指令、人格分身码、先知预判建议\n· 会话可本地+云端一并删除；共享 token 支持访问密码解锁，并显示贡献者名字\n· 主 App 不再内置 root 挖掘，token 只从官网实时读取，无 root/Shizuku 也能对话\n· 解析页：批量解析、封面/音频提取、收藏夹、历史过滤、成功率与耗时统计"
+  "notes": "· AI 界面整页重做：玻璃质感 + 紫蓝渐变光晕，气泡/芯片/输入栏与主站统一\n· 多 token 选择器：按名字搜索、按有无密码过滤，明文直连、加密解锁，横幅实时显示连接状态\n· AI 权限中心：联网/上下文/播放控制/下载/外链/朗读/悬浮窗逐项开关\n· 五个概念功能：跨模块上下文、全息悬浮球、语音意念指令、人格分身码、先知预判建议\n· 会话可本地+云端一并删除；主 App 不内置 root 挖掘，token 只从官网实时读取\n· 视频解析页：批量解析、封面/音频提取、收藏夹、历史过滤、成功率与耗时统计"
 }
