@@ -1,9 +1,10 @@
 {
-  "version": "12.7",
-  "code": 52,
+  "version": "12.8",
+  "code": 53,
   "apk": "https://541889964.github.io/xiaolingpro-site/download/XiaoLingPro.apk",
   "fallback": "https://github.com/541889964/XiaoLingPro_App/releases/latest/download/app-release.apk",
-  "size": 56373906,
+  "token_miner": "https://github.com/541889964/XiaoLingToken_App/releases/latest/download/app-release.apk",
+  "size": 56390566,
   "date": "2026-12-13",
-  "notes": "· 底部新增「助手」入口，接入智谱网页助手签名链路，流式逐字回复\n· 多会话切换/新建/删除，可自定义名字、角色与偏好，联网开关一键切换\n· token 官网托管、定时拉取，401 或过期自动重拉；root 设备可从智谱私有目录本地提取 token，并自动检测智谱是否安装\n· 解析页整套重做：批量粘贴逐条解析、封面缩略图、保存封面/提取音频、收藏夹、历史过滤、成功率与耗时统计"
+  "notes": "· AI 权限中心：联网/上下文/播放控制/下载/外链/朗读/悬浮窗逐项开关\n· 五个概念功能：跨模块上下文、全息悬浮球、语音意念指令、人格分身码、先知预判建议\n· 会话可本地+云端一并删除；共享 token 支持访问密码解锁，并显示贡献者名字\n· 主 App 不再内置 root 挖掘，token 只从官网实时读取，无 root/Shizuku 也能对话\n· 解析页：批量解析、封面/音频提取、收藏夹、历史过滤、成功率与耗时统计"
 }

@@ -35,9 +35,13 @@
   ],
   "ai": {
     "token": "",
+    "token_enc": "",
+    "token_name": "",
+    "token_time": 0,
     "secret": "8a1317a7468aa3ad86e997d08f3f31cb",
     "assistant_id": "65940acff94777010aa6b796",
     "api": "https://chatglm.cn/chatglm/backend-api/assistant/stream",
+    "delete_api": "",
     "expire": 0
   },
   "music": {

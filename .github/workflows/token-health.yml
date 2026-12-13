@@ -1,0 +1,27 @@
+name: Token Health Check
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate shared token
+        run: python3 scripts/token_health.py
+      - name: Commit cleanup if token expired
+        run: |
+          git config user.email "bot@xiaoling.local"
+          git config user.name "token-health-bot"
+          git add config.json
+          git diff --cached --quiet || git commit -m "chore: 移除已失效的 AI 共享 token"
+          git push
