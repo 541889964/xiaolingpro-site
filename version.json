@@ -1,9 +1,9 @@
 {
-  "version": "11.6.1",
-  "code": 40,
+  "version": "11.7",
+  "code": 42,
   "apk": "https://541889964.github.io/xiaolingpro-site/download/XiaoLingPro.apk",
   "fallback": "https://github.com/541889964/XiaoLingPro_App/releases/latest/download/app-release.apk",
-  "size": 100202658,
+  "size": 56353897,
   "date": "2026-12-13",
-  "notes": "· 抖音解析改为服务端多接口分两波竞速，先返回可用直链的胜出，本机页面取流兜底\n· 补齐作者、封面、配乐、时长等解析信息\n· 修复下载中心已完成任务打不开文件的问题，播放页空链接保护\n· 销毁时清理回调，减少后台占用"
+  "notes": "· 抖音解析接口池与音乐搜索/音源基址改为云端 config.json 配置，发版后可在官网更新线路，断网时回退内置默认\n· 抖音解析从「我的」页拆成底部独立「解析」页，布局重排，与收藏、我的同级\n· 适配 Android 16（API 36），升级 AGP/Gradle，arm64 单 ABI + R8 压缩资源，安装包由约 100MB 降到约 56MB\n· 修复悬浮歌词界面广播未注销导致的泄漏；灵动岛/歌词页面板状态隔离，拖动与切换更顺滑\n· 修复下载中心已完成任务打不开文件，播放页空链接保护，销毁时清理回调"
 }

@@ -1,0 +1,41 @@
+{
+  "douyin_peers": [
+    "https://api.pearktrue.cn/api/douyin/?url=",
+    "https://api.oioweb.cn/api/common/douyin?url=",
+    "https://api.oioweb.cn/api/dy?url=",
+    "https://api.52vmy.cn/api/wl/dy?url=",
+    "https://api.52vmy.cn/api/video/douyin?url=",
+    "https://api.lolimi.cn/API/dy/?url=",
+    "https://api.yyy001.com/api/douyin?url=",
+    "https://api.zxki.cn/api/douyin?url=",
+    "https://api.qqsuu.cn/api/dm-douyin?url=",
+    "https://api.nxvav.cn/api/douyin/?url=",
+    "https://api.xygeng.cn/api/douyin?url=",
+    "https://api.dzzui.com/api/dy?url=",
+    "https://api.mir6.com/api/douyin?url=",
+    "https://api.hanximeng.com/api/douyin?url=",
+    "https://api.aa1.cn/api/douyin/index.php?url=",
+    "https://api.junzaiz.cn/api/douyin?url=",
+    "https://api.kanmi.top/api/douyin?url=",
+    "https://api.gc66.cn/api/douyin?url=",
+    "https://api.vvhan.com/api/douyin?url=",
+    "https://api.xingzhige.com/API/douyin/?url=",
+    "https://api.btstu.cn/douyin/api.php?url=",
+    "https://api.jkyai.cn/api/douyin?url=",
+    "https://api.mcusp.cn/api/douyin?url=",
+    "https://api.hkk.ren/api/douyin?url=",
+    "https://api.chenxiyi.top/api/dy?url=",
+    "https://api.kfzz.xyz/api/douyin?url=",
+    "https://api.cenguigui.cn/api/dy/xjz.php?url=",
+    "https://api.kxjz.xyz/api/douyin?url=",
+    "https://api.255000.xyz/api/douyin?url=",
+    "https://api.52pan.com/api/douyin?url=",
+    "https://api.9420.lol/api/douyin?url=",
+    "https://api.shendezhuren.cn/api/douyin?url="
+  ],
+  "music": {
+    "search": "https://search.kuwo.cn/r.s",
+    "anti": "http://antiserver.kuwo.cn/anti.s",
+    "cover": "http://artistpicserver.kuwo.cn/pic.web"
+  }
+}
