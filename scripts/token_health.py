@@ -97,12 +97,18 @@ def main():
     tokens = ai.get("tokens")
     if isinstance(tokens, list):
         kept = []
+        now = time_ms()
         for entry in tokens:
             if not isinstance(entry, dict):
                 continue
             plain = entry.get("token", "")
             enc = entry.get("token_enc", "")
             name = entry.get("name", "")
+            expire = entry.get("expire", 0)
+            if isinstance(expire, (int, float)) and expire > 0 and now > expire:
+                print(f"[tokens] 已到失效时间，移除：{name or '未命名'}")
+                changed = True
+                continue
             if plain:
                 code = probe(plain, secret, assistant, api)
                 print(f"[tokens] {name or '未命名'} probe status: {code}")
