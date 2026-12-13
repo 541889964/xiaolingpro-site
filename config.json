@@ -43,7 +43,14 @@
     "api": "https://chatglm.cn/chatglm/backend-api/assistant/stream",
     "delete_api": "",
     "expire": 0,
-    "tokens": []
+    "tokens": [
+      {
+        "name": "福利",
+        "time": 1797152007970,
+        "token_enc": "igA26Xq3TpIr/02UCEXFR21txe9PUwEZqh8X4eHz1he5Oja4NpVUsR7yUJQ0cOU6TWjH9mtUH0ivERi0ndbKJ5gwFfZxqnWTE99tsiVx9h0QSebRNXM5ZbEQHZ3dwcsWhjYWxCu/eZgc2FOYJHLmM1BN4fBuWRBl/xEKtJ3W3AreNCjIYb1+jA33aY8tduYZSl7I2XxkPmKkBTOCmtWUHpU3OM91vleQE8xQkG5m5hETXdvZMnMHYqERJILB1OUF3hgr0HG/RLJWz22cKnLbLElL2PRscwRiowYKncHC8iuCIAbHcr9pog3aRJc2ZdQsU12+ymBcBH2gEzedwMHcKN0gTsdxqmqpDdlDnCpy4TxPTeXrb1kbQL4GDZ6e0csJhSBO12KTVLFduHS1B2zvLmRju65xfDhFsyU7oNLB4gfCVDTlQZ0AyzXGXqwHePkmcz3k9GU=",
+        "token_pwd": true
+      }
+    ]
   },
   "music": {
     "search": "https://search.kuwo.cn/r.s",
