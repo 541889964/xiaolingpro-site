@@ -1,9 +1,9 @@
 {
-  "version": "11.7",
-  "code": 42,
+  "version": "11.8",
+  "code": 43,
   "apk": "https://541889964.github.io/xiaolingpro-site/download/XiaoLingPro.apk",
   "fallback": "https://github.com/541889964/XiaoLingPro_App/releases/latest/download/app-release.apk",
-  "size": 56353897,
+  "size": 56354153,
   "date": "2026-12-13",
-  "notes": "· 抖音解析接口池与音乐搜索/音源基址改为云端 config.json 配置，发版后可在官网更新线路，断网时回退内置默认\n· 抖音解析从「我的」页拆成底部独立「解析」页，布局重排，与收藏、我的同级\n· 适配 Android 16（API 36），升级 AGP/Gradle，arm64 单 ABI + R8 压缩资源，安装包由约 100MB 降到约 56MB\n· 修复悬浮歌词界面广播未注销导致的泄漏；灵动岛/歌词页面板状态隔离，拖动与切换更顺滑\n· 修复下载中心已完成任务打不开文件，播放页空链接保护，销毁时清理回调"
+  "notes": "· 剪贴板自动识别抖音分享口令/链接，进解析页即自动填好\n· 解析出的视频、图集可一键设为背景壁纸（动态/静态）\n· 修复静态/动态壁纸被缩小、留边，改为按屏幕比例铺满裁切\n· 新增云端推荐壁纸，可随官网配置后台更新\n· 液态玻璃浓淡、圆角可调；设置页新增「本次更新了什么」更新日志\n· 适配 Android 16（API 36），安装包约 54MB"
 }

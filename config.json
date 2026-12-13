@@ -37,5 +37,6 @@
     "search": "https://search.kuwo.cn/r.s",
     "anti": "http://antiserver.kuwo.cn/anti.s",
     "cover": "http://artistpicserver.kuwo.cn/pic.web"
-  }
+  },
+  "wallpapers": []
 }
