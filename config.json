@@ -38,5 +38,46 @@
     "anti": "http://antiserver.kuwo.cn/anti.s",
     "cover": "http://artistpicserver.kuwo.cn/pic.web"
   },
-  "wallpapers": []
+  "wallpapers": [
+    {
+      "type": "douyin",
+      "url": "https://v.douyin.com/takbaBI7pbU/",
+      "title": "萝莉长腿动态壁纸"
+    },
+    {
+      "type": "douyin",
+      "url": "https://v.douyin.com/8-GmHj3tIRg/",
+      "title": "女仆猫羽雫"
+    },
+    {
+      "type": "douyin",
+      "url": "https://v.douyin.com/dSqE-qKahdE/",
+      "title": "伊蕾娜"
+    },
+    {
+      "type": "douyin",
+      "url": "https://v.douyin.com/7KQWaMVpX2g/",
+      "title": "和栗薰子 竖屏"
+    },
+    {
+      "type": "douyin",
+      "url": "https://v.douyin.com/TyAsmgJ-UUY/",
+      "title": "刀锋星火 动态壁纸"
+    },
+    {
+      "type": "douyin",
+      "url": "https://v.douyin.com/yu4h5M2nUZQ/",
+      "title": "芙宁娜 高清壁纸"
+    },
+    {
+      "type": "douyin",
+      "url": "https://v.douyin.com/uhj9qHPGy78/",
+      "title": "友利奈绪"
+    },
+    {
+      "type": "douyin",
+      "url": "https://v.douyin.com/mVYuMeSxRUA/",
+      "title": "真昼 动态壁纸"
+    }
+  ]
 }

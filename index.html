@@ -499,7 +499,7 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
   <header class="hero">
     <div class="hero-in">
       <div>
-        <div class="badge"><i></i><span>v11.8 · 独立开发 · 无广告</span></div>
+        <div class="badge"><i></i><span>v11.9 · 独立开发 · 无广告</span></div>
         <h1>抖音视频去水印，<br>顺手做成<em>音乐播放器</em>。</h1>
         <p class="sub">小灵 Pro 是一个安卓应用。把抖音分享链接丢进去，得到<b>无水印的原片</b>与图集原图；想听歌时它又是<b>酷我音乐播放器</b>，带逐字歌词、悬浮歌词和贴顶灵动岛。数据都在手机本地，不需要注册；新版本会在 App 里自己提示，不用回来看网页。</p>
         <div class="cta">
@@ -552,7 +552,7 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
 <!-- ===== 规格条 ===== -->
 <div class="stats">
   <div class="stats-in">
-    <div class="stat"><b>11.8</b><span>当前版本</span></div>
+    <div class="stat"><b>11.9</b><span>当前版本</span></div>
     <div class="stat"><b>54 MB</b><span>安装包体积</span></div>
     <div class="stat"><b>2</b><span>核心工具</span></div>
     <div class="stat"><b>0</b><span>广告与推送</span></div>
@@ -825,10 +825,11 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
   <section class="blk" id="changelog">
     <div class="head rv">
       <span class="kicker">CHANGELOG</span>
-      <h2>一路改到 11.8</h2>
+      <h2>一路改到 11.9</h2>
     </div>
     <div class="tline">
-      <div class="tl-row hot rv"><div class="v">v11.8 · 当前</div><h4>解析一键设壁纸 · 壁纸铺满修复 · 玻璃可调</h4><p>进解析页自动读剪贴板识别抖音口令/链接；解析出的视频、图集可一键设为动态或静态背景。修复静态/动态壁纸被缩小、留边，改为按屏幕比例铺满裁切；新增云端推荐壁纸，随官网配置后台更新。液态玻璃浓淡、圆角可调，设置页新增「本次更新了什么」更新日志。</p></div>
+      <div class="tl-row hot rv"><div class="v">v11.9 · 当前</div><h4>玻璃即时生效 · 重置背景即时恢复 · 解析链路加固</h4><p>解析页自动识别分享口令，不再要求先解析出作品 id，接口竞速超时放宽到 10 秒；修复液态玻璃浓淡/圆角切换后不即时生效，回到主页即按新参数重绘。重置背景无需退出 App，返回主页即时恢复默认，无壁纸时旧图/旧视频不再残留；修掉更新日志弹窗叠两层、文字压在一起的问题。推荐壁纸支持抖音分享链接，选中后自动解析取片设为背景。</p></div>
+      <div class="tl-row rv"><div class="v">v11.8</div><h4>解析一键设壁纸 · 壁纸铺满修复 · 玻璃可调</h4><p>进解析页自动读剪贴板识别抖音口令/链接；解析出的视频、图集可一键设为动态或静态背景。修复静态/动态壁纸被缩小、留边，改为按屏幕比例铺满裁切；新增云端推荐壁纸，随官网配置后台更新。液态玻璃浓淡、圆角可调，设置页新增「本次更新了什么」更新日志。</p></div>
       <div class="tl-row rv"><div class="v">v11.7</div><h4>云端可更新线路 · 解析独立成页 · 瘦身到 54MB</h4><p>抖音解析接口池和音乐搜索/音源基址搬到官网 config.json，发版后不用改 App 就能更新线路，离线时回退内置默认；解析从「我的」页拆成底部独立「解析」页，和收藏、我的同级。适配 Android 16（API 36），arm64 单架构 + R8 压缩资源，安装包由约 100MB 降到约 56MB；修掉悬浮歌词界面广播未注销的泄漏，灵动岛与歌词面板状态隔离，拖动和切换更顺滑。</p></div>
       <div class="tl-row rv"><div class="v">v11.6.1</div><h4>解析多线路竞速 + 下载与隐患修复</h4><p>服务端多个解析接口分两波竞速，先返回可用直链的胜出，本机页面取流作最后兜底；结果补齐作者、封面、配乐、时长。修了下载中心「已完成却打不开文件」的问题（记录真实文件地址与类型），播放页空链接保护，销毁时清理回调避免后台占用；解析结果里能看到配乐和时长。</p></div>
       <div class="tl-row rv"><div class="v">v11.5</div><h4>抖音解析重构：桌面页直链 + 备用兜底</h4><p>本机优先打开抖音桌面作品页，渲染后直接读 <video>/<source> 里的无水印直链，并收集多条 CDN 备用线路；文案、作者、封面按当前页面节点重新对齐。桌面页拿不到时，自动回退分享页解析与第三方接口兜底，修掉了旧版只走本机页面、绕过可用兜底的问题。</p></div>
@@ -850,7 +851,7 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
     <div class="head rv">
       <span class="kicker">ABOUT THE AUTHOR</span>
       <h2>谁写的</h2>
-      <p>一个人，业余时间，从零开始写到 11.8。</p>
+      <p>一个人，业余时间，从零开始写到 11.9。</p>
     </div>
     <div class="author rv">
       <img src="./assets/author.webp" alt="作者头像" loading="lazy">
@@ -881,10 +882,10 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
   <!-- ===== 下载 ===== -->
   <section class="blk" id="download" style="padding-top:26px">
     <div class="dl rv">
-      <h2>下载小灵 Pro 11.8</h2>
+      <h2>下载小灵 Pro 11.9</h2>
       <p>点一下就开始下载，不用登录、不用进 GitHub、不用注册网盘。<br>装好之后新版本会在 App 里自己提示。</p>
       <div class="cta">
-        <a class="btn btn-primary" href="https://541889964.github.io/xiaolingpro-site/download/XiaoLingPro.apk" download="XiaoLingPro-11.8.apk">
+        <a class="btn btn-primary" href="https://541889964.github.io/xiaolingpro-site/download/XiaoLingPro.apk" download="XiaoLingPro-11.9.apk">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5v10.5m0 0 4-4m-4 4-4-4M4.5 19h15" stroke="#1d130c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span>下载 APK · 54 MB</span>
         </a>
@@ -897,7 +898,7 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
         </button>
       </div>
       <div class="dlcard">
-        <span>版本 11.8</span><span>Android 8.1+</span><span>arm64 单架构</span><span>支持断点续传</span>
+        <span>版本 11.9</span><span>Android 8.1+</span><span>arm64 单架构</span><span>支持断点续传</span>
       </div>
       <div class="fine"><span>安装包约 54 MB，建议在 Wi-Fi 下下载；解析与音乐资源来自第三方公开接口，仅供个人学习使用，所有数据都存在本机。</span></div>
     </div>
