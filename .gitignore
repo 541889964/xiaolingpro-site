@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+
+# 后端运行时数据（账号 / 设备记录不入库）
+backend/data/

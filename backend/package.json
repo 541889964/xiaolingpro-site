@@ -1,0 +1,13 @@
+{
+  "name": "xiaoling-pro-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "小灵 Pro 账号 / 设备标识后端（零三方依赖，Node 原生 http）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
