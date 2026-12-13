@@ -499,7 +499,7 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
   <header class="hero">
     <div class="hero-in">
       <div>
-        <div class="badge"><i></i><span>v12.2 · 独立开发 · 无广告</span></div>
+        <div class="badge"><i></i><span>v12.3 · 独立开发 · 无广告</span></div>
         <h1>抖音视频去水印，<br>顺手做成<em>音乐播放器</em>。</h1>
         <p class="sub">小灵 Pro 是一个安卓应用。把抖音分享链接丢进去，得到<b>无水印的原片</b>与图集原图；想听歌时它又是<b>酷我音乐播放器</b>，带逐字歌词、悬浮歌词和贴顶灵动岛。数据都在手机本地，不需要注册；新版本会在 App 里自己提示，不用回来看网页。</p>
         <div class="cta">
@@ -552,7 +552,7 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
 <!-- ===== 规格条 ===== -->
 <div class="stats">
   <div class="stats-in">
-    <div class="stat"><b>12.2</b><span>当前版本</span></div>
+    <div class="stat"><b>12.3</b><span>当前版本</span></div>
     <div class="stat"><b>54 MB</b><span>安装包体积</span></div>
     <div class="stat"><b>2</b><span>核心工具</span></div>
     <div class="stat"><b>0</b><span>广告与推送</span></div>
@@ -825,10 +825,11 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
   <section class="blk" id="changelog">
     <div class="head rv">
       <span class="kicker">CHANGELOG</span>
-      <h2>一路改到 12.2</h2>
+      <h2>一路改到 12.3</h2>
     </div>
     <div class="tline">
-      <div class="tl-row hot rv"><div class="v">v12.2 · 当前</div><h4>歌词重进不回退 · 壁纸铺满 · 解析历史记录</h4><p>修复进播放页再返回、重进后歌词先跳回开头、几秒后才追上进度的问题；图片壁纸按屏幕居中裁切铺满，远端壁纸不再缩小留边。解析页新增「最近解析」记录，可一键重新解析、可清空；系统动态壁纸延迟兜底重载当前视频，文件缺失不再空转。</p></div>
+      <div class="tl-row hot rv"><div class="v">v12.3 · 当前</div><h4>重进播放页保留进度 · 歌词直接定位 · 系统壁纸权限补齐</h4><p>修复重进播放页被当成“恢复上次”重新解析、从头播放的问题，上次进度和歌词位置不再回退；歌词直接定位到当前句，不再从第一句滚动追帧。补上设置系统壁纸所需的 SET_WALLPAPER 权限，静态壁纸按屏幕居中裁切铺满；视频壁纸尺寸未上报时按竖屏先铺满兜底，不再缩小留边。</p></div>
+      <div class="tl-row rv"><div class="v">v12.2</div><h4>歌词重进不回退 · 壁纸铺满 · 解析历史记录</h4><p>修复进播放页再返回、重进后歌词先跳回开头、几秒后才追上进度的问题；图片壁纸按屏幕居中裁切铺满，远端壁纸不再缩小留边。解析页新增「最近解析」记录，可一键重新解析、可清空；系统动态壁纸延迟兜底重载当前视频，文件缺失不再空转。</p></div>
       <div class="tl-row rv"><div class="v">v12.1</div><h4>壁纸重复换片刷新 · 系统壁纸铺满 · 音乐随机/倍速修缺</h4><p>修复重复更换壁纸（含云端推荐）时旧画面、旧视频不刷新的问题；视频背景等表面就绪再装载，避免冻结成第一帧，重回页面自动续播。系统壁纸按屏幕真实尺寸裁切铺满，静态图不再被缩小留边；远端壁纸按真实类型落盘，避免图片当视频存导致黑屏。随机播放不再重复同一首，倍速档位与实际速度对齐；系统动态壁纸换片后自动重载。</p></div>
       <div class="tl-row rv"><div class="v">v12.0</div><h4>一键设为系统壁纸 · 玻璃可读性强化 · 壁纸链路修缺</h4><p>新增「设为手机桌面壁纸」：静态图直接写入系统壁纸，动态视频走系统动态壁纸预览。修复重置背景后旧图/旧视频残留、缓存文件不清理、图片方向未校正；回到前台不再重复重建播放器，视频不会每次重播。强化液态玻璃基底与压暗层，弹窗和卡片文字更清楚、描边更利落；修掉实验室页动态壁纸播放器未释放的泄漏。</p></div>
       <div class="tl-row rv"><div class="v">v11.9</div><h4>玻璃即时生效 · 重置背景即时恢复 · 解析链路加固</h4><p>解析页自动识别分享口令，不再要求先解析出作品 id，接口竞速超时放宽到 10 秒；修复液态玻璃浓淡/圆角切换后不即时生效，回到主页即按新参数重绘。重置背景无需退出 App，返回主页即时恢复默认，无壁纸时旧图/旧视频不再残留；修掉更新日志弹窗叠两层、文字压在一起的问题。推荐壁纸支持抖音分享链接，选中后自动解析取片设为背景。</p></div>
@@ -854,7 +855,7 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
     <div class="head rv">
       <span class="kicker">ABOUT THE AUTHOR</span>
       <h2>谁写的</h2>
-      <p>一个人，业余时间，从零开始写到 12.2。</p>
+      <p>一个人，业余时间，从零开始写到 12.3。</p>
     </div>
     <div class="author rv">
       <img src="./assets/author.webp" alt="作者头像" loading="lazy">
@@ -885,10 +886,10 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
   <!-- ===== 下载 ===== -->
   <section class="blk" id="download" style="padding-top:26px">
     <div class="dl rv">
-      <h2>下载小灵 Pro 12.2</h2>
+      <h2>下载小灵 Pro 12.3</h2>
       <p>点一下就开始下载，不用登录、不用进 GitHub、不用注册网盘。<br>装好之后新版本会在 App 里自己提示。</p>
       <div class="cta">
-        <a class="btn btn-primary" href="https://541889964.github.io/xiaolingpro-site/download/XiaoLingPro.apk" download="XiaoLingPro-12.2.apk">
+        <a class="btn btn-primary" href="https://541889964.github.io/xiaolingpro-site/download/XiaoLingPro.apk" download="XiaoLingPro-12.3.apk">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5v10.5m0 0 4-4m-4 4-4-4M4.5 19h15" stroke="#1d130c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span>下载 APK · 54 MB</span>
         </a>
@@ -901,7 +902,7 @@ footer{border-top:1px solid rgba(255,255,255,.06); padding:32px 0 44px; margin-t
         </button>
       </div>
       <div class="dlcard">
-        <span>版本 12.2</span><span>Android 8.1+</span><span>arm64 单架构</span><span>支持断点续传</span>
+        <span>版本 12.3</span><span>Android 8.1+</span><span>arm64 单架构</span><span>支持断点续传</span>
       </div>
       <div class="fine"><span>安装包约 54 MB，建议在 Wi-Fi 下下载；解析与音乐资源来自第三方公开接口，仅供个人学习使用，所有数据都存在本机。</span></div>
     </div>

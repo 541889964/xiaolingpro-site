@@ -1,9 +1,9 @@
 {
-  "version": "12.2",
-  "code": 47,
+  "version": "12.3",
+  "code": 48,
   "apk": "https://541889964.github.io/xiaolingpro-site/download/XiaoLingPro.apk",
   "fallback": "https://github.com/541889964/XiaoLingPro_App/releases/latest/download/app-release.apk",
-  "size": 56355213,
+  "size": 56355301,
   "date": "2026-12-13",
-  "notes": "· 修复进播放页再返回、重进后歌词先跳回开头、几秒后才追上进度的问题\n· 图片壁纸按屏幕居中裁切铺满，远端壁纸不再缩小留边\n· 解析页新增「最近解析」记录，可一键重新解析，可清空\n· 系统动态壁纸延迟兜底重载当前视频，文件缺失不再空转\n· 视频背景等表面就绪再装载，重回页面自动续播"
+  "notes": "· 修复重进播放页被当成“恢复上次”重新解析、从头播放的问题，保留上次进度\n· 歌词直接定位到当前句，不再从第一句滚动追帧\n· 补上设置系统壁纸所需的 SET_WALLPAPER 权限，静态壁纸可正常写入\n· 静态壁纸按屏幕居中裁切铺满，调用改为标准写法\n· 视频壁纸尺寸未上报时按竖屏先铺满兜底，不再缩小留边"
 }
