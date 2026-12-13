@@ -1,10 +1,10 @@
 {
-  "version": "12.9.3",
-  "code": 57,
+  "version": "12.9.4",
+  "code": 58,
   "apk": "https://541889964.github.io/xiaolingpro-site/download/XiaoLingPro.apk",
   "fallback": "https://github.com/541889964/XiaoLingPro_App/releases/latest/download/app-release.apk",
   "token_miner": "",
-  "size": 56391802,
+  "size": 56391958,
   "date": "2026-12-13",
-  "notes": "· AI 私有记忆档案：听过的歌、收藏、解析作品自动归档，可据此追问\n· 对话直接操作 App：一句话播放/暂停/切歌/打开播放器（受权限开关把关）\n· token 可选失效时间：到点官网巡检直接删除；选择器显示失效时间\n· 图集动图按 .gif 原样下载，不再存成静态封面\n· AI 气泡/悬浮球视觉与按压动效优化，列表滑动更顺滑\n· 会话可本地+云端一并删除；主 App 不内置 root 挖掘，token 只从官网实时读取"
+  "notes": "· AI 弹窗改为紫蓝玻璃渐变，覆盖默认灰色面板，与会话/权限/人设/选择器风格统一\n· AI 私有记忆档案：听过的歌、收藏、解析作品自动归档，可据此追问\n· 对话直接操作 App：一句话播放/暂停/切歌/打开播放器（受权限开关把关）\n· token 可选失效时间：到点官网巡检直接删除；选择器显示失效时间\n· 图集动图按 .gif 原样下载，不再存成静态封面\n· AI 气泡/悬浮球视觉与按压动效优化，列表滑动更顺滑"
 }
