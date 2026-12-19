@@ -51,13 +51,6 @@
         "token_pwd": true
       },
       {
-        "name": "你们爸爸的",
-        "time": 1797676006507,
-        "expire": 1797697606507,
-        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiLnlKjmiLdfMFc5NlhwIiwiZXhwIjoxNzk3NjgzMDgyLCJuYmYiOjE3OTc1OTY2ODIsImlhdCI6MTc5NzU5NjY4MiwianRpIjoiMzJjNmIwNDFhZmVhNDc4YjlhNTIyMDkxYzU2M2ZlY2EiLCJ1aWQiOiI2YjAwMWZjOThjNWNjZTJiZTdmYzFjODYiLCJkZXZpY2VfaWQiOiJhYzg2Y2FiZGRiODAwMmJlIiwidHlwZSI6ImFjY2VzcyJ9.Z1AR5h2mwbDYXKihDvOjRjD2TB715zXIxAE_dn2f2fI",
-        "token_pwd": false
-      },
-      {
         "name": "",
         "time": 1797683499614,
         "expire": 1797705099614,
